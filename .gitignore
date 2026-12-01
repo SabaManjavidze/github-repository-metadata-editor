@@ -1,0 +1,5 @@
+node_modules/
+dist/
+coverage/
+# The original screenshot contains a personal email; publish the redacted copy instead.
+/public/repos.png

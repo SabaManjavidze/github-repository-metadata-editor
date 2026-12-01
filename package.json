@@ -1,0 +1,16 @@
+{
+  "name": "github-repository-metadata-editor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.287",
+    "typescript": "^5.7.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}

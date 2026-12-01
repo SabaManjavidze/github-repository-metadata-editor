@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Repository Metadata Editor - Settings</title>
+  </head>
+  <body>
+    <main class="settings">
+      <h1>GitHub Repository Metadata Editor</h1>
+      <p>
+        Add a fine-grained personal access token to allow the extension to save
+        repository metadata.
+      </p>
+      <form id="token-form">
+        <label for="token">Fine-grained personal access token</label>
+        <input id="token" name="token" type="password" autocomplete="off" required />
+        <button type="submit">Save token</button>
+      </form>
+      <p id="token-status" role="status" aria-live="polite"></p>
+      <button id="remove-token" type="button" hidden>Remove saved token</button>
+      <p class="help">
+        Create a token for the repositories you want to edit. Grant the
+        <strong>Administration: read and write</strong> repository permission.
+        The token is stored in this browser profile and sent only to
+        api.github.com.
+      </p>
+    </main>
+    <script type="module" src="/src/options.ts"></script>
+  </body>
+</html>

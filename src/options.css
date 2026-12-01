@@ -1,0 +1,44 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 2rem;
+  color: CanvasText;
+  background: Canvas;
+}
+
+.settings {
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+form {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 32rem;
+}
+
+input,
+button {
+  box-sizing: border-box;
+  min-height: 2.5rem;
+  padding: 0.5rem 0.75rem;
+  font: inherit;
+}
+
+button {
+  width: fit-content;
+  cursor: pointer;
+}
+
+#token-status[data-error="true"] {
+  color: #cf222e;
+}
+
+.help {
+  margin-top: 2rem;
+  line-height: 1.5;
+}

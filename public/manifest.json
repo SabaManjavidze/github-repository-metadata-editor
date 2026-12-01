@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Repository Metadata Editor",
+  "version": "0.1.0",
+  "description": "Edit repository descriptions, website URLs, and topics from your GitHub repositories list.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://github.com/*",
+    "https://api.github.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_page": "options.html"
+}
